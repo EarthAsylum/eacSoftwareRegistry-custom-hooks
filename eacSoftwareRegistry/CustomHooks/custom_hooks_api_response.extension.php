@@ -24,7 +24,7 @@ class custom_hooks_api_response extends \EarthAsylumConsulting\abstract_extensio
 	/**
 	 * @var string extension version
 	 */
-	const VERSION		= '26.1119.1';
+	const VERSION		= '26.1211.1';
 
 	/**
 	 * @var string to set default tab name
@@ -126,7 +126,7 @@ class custom_hooks_api_response extends \EarthAsylumConsulting\abstract_extensio
 	 * @param string $apiAction One of 'create', 'activate', 'revise', 'deactivate', 'verify' or 'update' (non-api)
 	 * @return array | WP_Error
 	 */
-	public function api_registration_values(array $registration, object $wpPost, string $apiAction)
+	public function api_registration_values(array $registration, ?object $wpPost, string $apiAction)
 	{
 		global $wp, $wpdb;
 
@@ -146,7 +146,7 @@ class custom_hooks_api_response extends \EarthAsylumConsulting\abstract_extensio
 	 * @param string $apiAction One of 'create', 'activate', 'revise', 'deactivate', 'verify' or 'update' (non-api)
 	 * @return array | WP_Error
 	 */
-	public function validate_registration(array $registration, object $wpPost, string $apiAction)
+	public function validate_registration(array $registration, ?object $wpPost, string $apiAction)
 	{
 		global $wp, $wpdb;
 
@@ -166,7 +166,7 @@ class custom_hooks_api_response extends \EarthAsylumConsulting\abstract_extensio
 	 * @param object $wpPost WP_Post object
 	 * @return bool
 	 */
-	public function is_valid_registration(bool $valid, array $registration, object $wpPost): bool
+	public function is_valid_registration(bool $valid, array $registration, ?object $wpPost): bool
 	{
 		global $wp, $wpdb;
 

@@ -24,7 +24,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	/**
 	 * @var string extension version
 	 */
-	const VERSION		= '26.1119.1';
+	const VERSION		= '26.1211.1';
 
 	/**
 	 * @var string to set default tab name
@@ -213,7 +213,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_activate_registration(array $requestParams, object $wpPost)
+	public function api_activate_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 
@@ -232,7 +232,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_revise_registration(array $requestParams, object $wpPost)
+	public function api_revise_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 
@@ -251,7 +251,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_renew_registration(array $requestParams, object $wpPost)
+	public function api_renew_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 
@@ -270,7 +270,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_deactivate_registration(array $requestParams, object $wpPost)
+	public function api_deactivate_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 
@@ -289,7 +289,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_verify_registration(array $requestParams, object $wpPost)
+	public function api_verify_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 
@@ -308,7 +308,7 @@ class custom_hooks_api_request extends \EarthAsylumConsulting\abstract_extension
 	 * @param object $wpPost WP_Post object
 	 * @return array | WP_Error
 	 */
-	public function api_refresh_registration(array $requestParams, object $wpPost)
+	public function api_refresh_registration(array $requestParams, ?object $wpPost)
 	{
 		global $wp, $wpdb;
 

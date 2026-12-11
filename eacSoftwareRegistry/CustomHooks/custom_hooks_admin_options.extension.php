@@ -24,7 +24,7 @@ class custom_hooks_admin_options extends \EarthAsylumConsulting\abstract_extensi
 	/**
 	 * @var string extension version
 	 */
-	const VERSION		= '26.1119.1';
+	const VERSION		= '26.1211.1';
 
 	/**
 	 * @var string to set default tab name
@@ -323,7 +323,7 @@ class custom_hooks_admin_options extends \EarthAsylumConsulting\abstract_extensi
 	 * @param object $wpPost WP_Post object
 	 * @return array
 	 */
-	public function admin_email_headers(array $headers, array $registration, object $wpPost): array
+	public function admin_email_headers(array $headers, array $registration, ?object $wpPost): array
 	{
 		global $wp, $wpdb;
 
@@ -343,7 +343,7 @@ class custom_hooks_admin_options extends \EarthAsylumConsulting\abstract_extensi
 	 * @param object $wpPost WP_Post object
 	 * @return string
 	 */
-	public function admin_email_style(string $style, array $registration, object $wpPost): string
+	public function admin_email_style(string $style, array $registration, ?object $wpPost): string
 	{
 		global $wp, $wpdb;
 
@@ -362,7 +362,7 @@ class custom_hooks_admin_options extends \EarthAsylumConsulting\abstract_extensi
 	 * @param object $wpPost WP_Post object
 	 * @return string
 	 */
-	public function admin_email_message(string $message, array $registration, object $wpPost): string
+	public function admin_email_message(string $message, array $registration, ?object $wpPost): string
 	{
 		global $wp, $wpdb;
 

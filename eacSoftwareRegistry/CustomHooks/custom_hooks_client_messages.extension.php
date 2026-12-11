@@ -179,7 +179,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param string $apiAction One of 'create', 'activate', 'revise', 'deactivate', 'verify' or 'update' (non-api)
 	 * @return array
 	 */
-	public function registration_notices(array $notices, array $registration, object $wpPost, string $apiAction): array
+	public function registration_notices(array $notices, array $registration, ?object $wpPost, string $apiAction): array
 	{
 		global $wp, $wpdb;
 
@@ -199,7 +199,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param string $apiAction One of 'create', 'activate', 'revise', 'deactivate', 'verify' or 'update' (non-api)
 	 * @return string
 	 */
-	public function registration_message(string $message, array $registration, object $wpPost, string $apiAction): string
+	public function registration_message(string $message, array $registration, ?object $wpPost, string $apiAction): string
 	{
 		global $wp, $wpdb;
 
@@ -219,7 +219,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param string $apiAction One of 'create', 'activate', 'revise', 'deactivate', 'verify' or 'update' (non-api)
 	 * @return mixed
 	 */
-	public function registration_supplemental($supplemental, array $registration, object $wpPost, string $apiAction)
+	public function registration_supplemental($supplemental, array $registration, ?object $wpPost, string $apiAction)
 	{
 		global $wp, $wpdb;
 
@@ -283,7 +283,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param object $wpPost WP_Post object
 	 * @return array
 	 */
-	public function client_email_headers(array $headers, array $registration, object $wpPost): array
+	public function client_email_headers(array $headers, array $registration, ?object $wpPost): array
 	{
 		global $wp, $wpdb;
 
@@ -302,7 +302,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param object $wpPost WP_Post object
 	 * @return string
 	 */
-	public function client_email_style(string $style, array $registration, object $wpPost): string
+	public function client_email_style(string $style, array $registration, ?object $wpPost): string
 	{
 		global $wp, $wpdb;
 
@@ -321,7 +321,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param object $wpPost WP_Post object
 	 * @return string
 	 */
-	public function client_email_message(string $message, array $registration, object $wpPost): string
+	public function client_email_message(string $message, array $registration, ?object $wpPost): string
 	{
 		global $wp, $wpdb;
 
@@ -340,7 +340,7 @@ class custom_hooks_client_messages extends \EarthAsylumConsulting\abstract_exten
 	 * @param object $wpPost WP_Post object
 	 * @return string
 	 */
-	public function client_email_footer(string $message, array $registration, object $wpPost): string
+	public function client_email_footer(string $message, array $registration, ?object $wpPost): string
 	{
 		global $wp, $wpdb;
 
